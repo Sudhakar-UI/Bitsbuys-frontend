@@ -2305,6 +2305,46 @@ option {
   position: relative;
 }
 
+.orderbook-ratio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.orderbook-ratio__label {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.orderbook-ratio__label--buy {
+  color: #69bd91;
+}
+
+.orderbook-ratio__label--sell {
+  color: #e25362;
+}
+
+.orderbook-ratio__bar {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 6px;
+  gap: 2px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.orderbook-ratio__fill--buy {
+  background: #69bd91;
+}
+
+.orderbook-ratio__fill--sell {
+  background: #e25362;
+}
+
 .walletassets {
   grid-area: walletassets;
 }
@@ -3099,6 +3139,7 @@ option {
 
 .userpanelpage .headbg .navbar-brand {
   text-align: center;
+  width: auto;
 }
 
 .livepricemobile .dropdown .dropdown-menu {
@@ -6892,6 +6933,15 @@ input[readonly] {
   gap: 20px;
 }
 
+.new-flex-depo-x {
+  display: flex !important;
+  align-items: start;
+}
+
+.new-flex-depo-x.notestitle p:last-child {
+  text-align: start;
+}
+
 /*media css start*/
 
 @media (max-width: 1860px) {
@@ -7610,7 +7660,7 @@ input[readonly] {
   }
 
   .logo {
-    max-width: 120px;
+    max-width: 50px;
   }
 
   .usermenudrop .dropdown-menu {
@@ -7644,7 +7694,7 @@ input[readonly] {
   .uheadbg .navbar-collapse {
     display: flex;
     position: absolute;
-    top: 10px;
+    top: 20px;
     right: 10px;
     border: 0px !important;
     margin: 0px !important;
@@ -7870,7 +7920,7 @@ input[readonly] {
   .mobiletoggle {
     position: absolute;
     left: 4px;
-    top: 15px;
+    top: 25px;
     display: block;
   }
 
@@ -7962,7 +8012,7 @@ input[readonly] {
     left: 50%;
   } */
   .mobiletoggle {
-    top: 16px;
+    top: 20px;
   }
 
   .userpanelpage .headermenu .dropdown-menu {
@@ -8254,7 +8304,7 @@ input[readonly] {
   }
 
   .uheadbg .navbar-collapse {
-    top: 6px;
+    top: 15px;
   }
 }
 
@@ -10391,9 +10441,12 @@ input[readonly] {
     flex-wrap: wrap;
   }
 
-  .leftsidetabbg .notestitle p:last-child {
+  /* .leftsidetabbg .notestitle p:last-child {
     text-align: left;
   }
+  .leftsidetabbg .new-flex-depo-x.notestitle p:last-child {
+    text-align: center;
+  } */
 
   .notestitle p>.t-black {
     font-size: 15px;
@@ -10802,6 +10855,12 @@ input[readonly] {
   .expand-input:focus-within {
     width: 80px;
   } */
+}
+
+@media (max-width: 400px) {
+  .new-flex-depo-x.notestitle p:last-child {
+    text-align: center;
+  }
 }
 
 @media (max-width: 375px) {
